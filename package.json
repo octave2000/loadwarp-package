@@ -1,0 +1,16 @@
+{
+  "name": "loadwarp",
+  "description": "LoadWarp is a lightweight service discovery tool that keeps your apps online by automatically finding healthy servers and routing traffic to the best endpoint. It removes the need for hardcoded IPs or manual configs, supports instant scaling, and provides intelligent failover for high reliability. Simple to use, fast to deploy, and built for developers who need zero downtime.",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@changesets/cli": "^2.29.7"
+  }
+}
